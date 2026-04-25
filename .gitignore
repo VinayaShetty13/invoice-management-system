@@ -1,0 +1,33 @@
+# Build outputs
+/build/
+/out/
+/target/
+
+# Gradle
+/.gradle/
+/gradle-app.setting
+gradle-app.setting
+
+# IDE files
+/.idea/
+/*.iml
+/*.ipr
+/*.iws
+
+# Logs
+*.log
+logs/
+
+# OS/filesystem
+.DS_Store
+Thumbs.db
+
+# Compiled classes
+*.class
+
+# Environment/config
+.env
+
+# Coverage / test artifacts
+/coverage/
+/jacoco-report/
